@@ -10,3 +10,5 @@ Sorted letters are printed as characters, numeric arrays are printed as numbers.
 This design avoids hardcoding rules for specific arrays.
 The code is modular with main.c, sort.c, and sort.h.
 Compile with gcc main.c sort.c -o sort_program and run ./sort_program.
+
+//final
